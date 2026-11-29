@@ -342,23 +342,28 @@ same URLs from both the server and the host — no `/etc/hosts` entry needed.
 
 ## Submodules
 
-This repository includes the following submodules:
+This repository includes the following submodules, each pinned to a release:
 
-| Submodule                                 | Description                                       |
-|-------------------------------------------|---------------------------------------------------|
-| `dtool`                                   | dtool CLI meta-package                             |
-| `dtoolcore`                               | Core Python API for managing datasets             |
-| `dtool-s3`                                | S3 storage backend for dtool                      |
-| `dtool-dserver`                           | Storage broker for accessing datasets via dserver |
-| `dservercore`                             | dserver Flask application                         |
-| `dserver-search-plugin-mongo`             | MongoDB search plugin                             |
-| `dserver-retrieve-plugin-mongo`           | MongoDB retrieve plugin                           |
-| `dserver-dependency-graph-plugin`         | Dependency graph extension                        |
-| `dserver-notification-plugin`             | Notification extension                            |
-| `dserver-signed-url-plugin`               | Signed URL generation plugin                      |
-| `dserver-token-generator-plugin-oauth2`   | OAuth2 (ORCID) JWT token generator plugin         |
-| `dserver-webapp`                          | Vue.js web frontend                               |
-| `dserver-client-js`                       | JavaScript/TypeScript client library              |
+| Submodule                                 | Version | Description                                       |
+|-------------------------------------------|---------|---------------------------------------------------|
+| `dtool`                                   | 3.28.0  | dtool CLI meta-package                            |
+| `dtoolcore`                               | 3.20.0  | Core Python API for managing datasets             |
+| `dtool-s3`                                | 0.15.0  | S3 storage backend for dtool                      |
+| `dtool-dserver`                           | 0.2.0   | Storage broker for accessing datasets via dserver |
+| `dservercore`                             | 0.23.0  | dserver Flask application                         |
+| `dserver-search-plugin-mongo`             | 0.5.0   | MongoDB search plugin                             |
+| `dserver-retrieve-plugin-mongo`           | 0.5.0   | MongoDB retrieve plugin                           |
+| `dserver-dependency-graph-plugin`         | 0.5.0   | Dependency graph extension                        |
+| `dserver-notification-plugin`             | 0.5.0   | Notification extension                            |
+| `dserver-signed-url-plugin`               | 0.1.0   | Signed URL generation plugin                      |
+| `dserver-token-generator-plugin-oauth2`   | 0.1.0   | OAuth2 (ORCID) JWT token generator plugin         |
+| `dserver-webapp`                          | 0.5.0   | Vue.js web frontend                               |
+| `dserver-client-js`                       | 0.1.0   | JavaScript/TypeScript client (npm `dserver-client`) |
+
+To work on a package, check out its `main` branch in the submodule
+(`git -C <submodule> checkout main`); the editable installs pick up the
+change. `git submodule update` returns all submodules to the pinned
+releases.
 
 ## Troubleshooting
 
