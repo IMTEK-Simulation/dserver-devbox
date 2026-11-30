@@ -357,7 +357,7 @@ This repository includes the following submodules, each pinned to a release:
 | `dserver-notification-plugin`             | 0.5.0   | Notification extension                            |
 | `dserver-signed-url-plugin`               | 0.1.0   | Signed URL generation plugin                      |
 | `dserver-token-generator-plugin-oauth2`   | 0.1.1   | OAuth2 (ORCID) JWT token generator plugin         |
-| `dserver-webapp`                          | 0.5.0   | Vue.js web frontend                               |
+| `dserver-webapp`                          | 0.6.0   | Vue.js web frontend                               |
 | `dserver-client-js`                       | 0.1.0   | JavaScript/TypeScript client (npm `dserver-client`) |
 
 To work on a package, check out its `main` branch in the submodule
