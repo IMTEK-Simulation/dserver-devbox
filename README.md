@@ -278,7 +278,7 @@ changes to the code are reflected immediately:
 - `dserver-dependency-graph-plugin` - Dependency graph extension
 - `dserver-signed-url-plugin` - Signed URL generation for direct S3/Azure access
 - `dserver-token-generator-plugin-oauth2` - OAuth2 (e.g. ORCID) JWT token generator
-- `dtool-identity-oidc` - Verification of creator identities of datasets (e.g. ORCID)
+- `dtool-identity-oidc` - Verification of signatures of datasets by identities (e.g. ORCID)
 
 The `dtool` CLI meta-package (and `dtool-dserver`) are installed from PyPI. See
 `devbox/setup-venv.sh` for the full list.
@@ -358,7 +358,7 @@ This repository includes the following submodules, each pinned to a release:
 | `dserver-notification-plugin`             | 0.5.0   | Notification extension                            |
 | `dserver-signed-url-plugin`               | 0.1.0   | Signed URL generation plugin                      |
 | `dserver-token-generator-plugin-oauth2`   | 0.1.1   | OAuth2 (ORCID) JWT token generator plugin         |
-| `dtool-identity-oidc`                     | main    | Creator identity verification (OpenID Connect)    |
+| `dtool-identity-oidc`                     | main    | Dataset signature verification (OpenID Connect)   |
 | `dserver-webapp`                          | 0.5.0   | Vue.js web frontend                               |
 | `dserver-client-js`                       | 0.1.0   | JavaScript/TypeScript client (npm `dserver-client`) |
 
