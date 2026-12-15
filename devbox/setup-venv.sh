@@ -34,6 +34,9 @@ pip install -e "$ROOT/dtoolcore"
 echo "==> Installing dtool-s3..."
 pip install -e "$ROOT/dtool-s3"
 
+echo "==> Installing dtool-identity-oidc (dataset signatures: dtool identity, verification)..."
+pip install -e "$ROOT/dtool-identity-oidc"
+
 echo "==> Installing dtool-dserver (dserver:// storage broker, dtool dserver login)..."
 pip install -e "$ROOT/dtool-dserver"
 

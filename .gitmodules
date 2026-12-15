@@ -37,3 +37,6 @@
 [submodule "dserver-token-generator-plugin-oauth2"]
 	path = dserver-token-generator-plugin-oauth2
 	url = git@github.com:jic-dtool/dserver-token-generator-plugin-oauth2.git
+[submodule "dtool-identity-oidc"]
+	path = dtool-identity-oidc
+	url = git@github.com:jic-dtool/dtool-identity-oidc.git
